@@ -1,0 +1,5 @@
+<?php
+require_once __DIR__ . '/../config/database.php';
+session_unset();
+session_destroy();
+redirect('/admin/login.php');
